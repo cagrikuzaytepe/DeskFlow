@@ -1,0 +1,15 @@
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\bin\Debug\net8.0\DeskFlow.Application.deps.json
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\bin\Debug\net8.0\DeskFlow.Application.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\bin\Debug\net8.0\DeskFlow.Application.pdb
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\bin\Debug\net8.0\DeskFlow.Domain.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\bin\Debug\net8.0\DeskFlow.Domain.pdb
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.Application.csproj.AssemblyReference.cache
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.Application.AssemblyInfoInputs.cache
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.Application.AssemblyInfo.cs
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.Application.csproj.CoreCompileInputs.cache
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.A049BD73.Up2Date
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.Application.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\refint\DeskFlow.Application.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\DeskFlow.Application.pdb
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Application\obj\Debug\net8.0\ref\DeskFlow.Application.dll

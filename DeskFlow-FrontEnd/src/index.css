@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand Colors */
+  --primary: #4F46E5;
+  /* Indigo 600 */
+  --primary-hover: #4338CA;
+  /* Indigo 700 */
+  --primary-light: #EEF2FF;
+  /* Indigo 50 */
+
+  /* Status Colors */
+  --status-available: #10B981;
+  /* Emerald 500 */
+  --status-booked: #F43F5E;
+  /* Rose 500 */
+
+  /* Surface Colors */
+  --bg-app: #F3F4F6;
+  /* Gray 100 */
+  --bg-card: #FFFFFF;
+  /* White */
+  --bg-sidebar: #1F2937;
+  /* Gray 800 */
+
+  /* Text Colors */
+  --text-main: #111827;
+  /* Gray 900 */
+  --text-secondary: #6B7280;
+  /* Gray 500 */
+  --text-on-dark: #F9FAFB;
+  /* Gray 50 */
+}
+
+/* Base resets */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  /* Prevent body scroll, handle in layout */
+}
+
+/* Transitions */
+.transition-fast {
+  transition: all 0.2s ease-in-out;
+}
+
+.transition-med {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Custom Scrollbar for content areas */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+/* Animations */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slideInRight 0.3s ease-out forwards;
+}

@@ -1,0 +1,20 @@
+{
+  "Version": 1,
+  "Hash": "6b6619JP41eI3nhTgDRBSV+l9n61v4yAZmGkEo+vJNU=",
+  "Source": "DeskFlow.API",
+  "BasePath": "_content/DeskFlow.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "DeskFlow.API\\wwwroot",
+      "Source": "DeskFlow.API",
+      "ContentRoot": "D:\\OneDrive\\Masaüstü\\DeskFlow\\DeskFlow-BackEnd\\src\\DeskFlow.API\\wwwroot\\",
+      "BasePath": "_content/DeskFlow.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [],
+  "Endpoints": []
+}

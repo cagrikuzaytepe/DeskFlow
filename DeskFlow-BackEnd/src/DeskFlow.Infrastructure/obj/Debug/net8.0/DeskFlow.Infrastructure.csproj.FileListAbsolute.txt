@@ -1,0 +1,17 @@
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\bin\Debug\net8.0\DeskFlow.Infrastructure.deps.json
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\bin\Debug\net8.0\DeskFlow.Infrastructure.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\bin\Debug\net8.0\DeskFlow.Infrastructure.pdb
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\bin\Debug\net8.0\DeskFlow.Application.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\bin\Debug\net8.0\DeskFlow.Domain.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\bin\Debug\net8.0\DeskFlow.Application.pdb
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\bin\Debug\net8.0\DeskFlow.Domain.pdb
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.Infrastructure.csproj.AssemblyReference.cache
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.Infrastructure.AssemblyInfoInputs.cache
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.Infrastructure.AssemblyInfo.cs
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.Infrastructure.csproj.CoreCompileInputs.cache
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.4C4A096E.Up2Date
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.Infrastructure.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\refint\DeskFlow.Infrastructure.dll
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\DeskFlow.Infrastructure.pdb
+D:\OneDrive\Masaüstü\DeskFlow\DeskFlow-BackEnd\src\DeskFlow.Infrastructure\obj\Debug\net8.0\ref\DeskFlow.Infrastructure.dll
